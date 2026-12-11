@@ -26,6 +26,10 @@ make
 
 También se puede instalar con `sudo make install` (queda en `/usr/local/bin`).
 
+## Ventana Principal del Programa
+
+![img1](imgs/img1.png)
+
 ## Uso
 
 - **Clic izquierdo** en un pad: reproducir el sonido.
@@ -60,6 +64,9 @@ Las asignaciones y el volumen se guardan automáticamente en:
 ```
 ~/.config/bateria/bateria.conf
 ```
+## Ventana de Configuración
+
+![img2](imgs/img2.png)
 
 Puedes editar el archivo con un editor de texto; los nombres de teclas son los
 de GDK (`space`, `a`, `Return`, `F1`, `KP_1`, …). Los caracteres sin nombre
